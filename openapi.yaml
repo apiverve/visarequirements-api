@@ -34,8 +34,9 @@ paths:
             type: string
           required: true
           description: >-
-            The passport's country: a two-letter ISO code such as US, or an
-            English name such as United States
+            The passport's country: a two-letter ISO code such as US, an English
+            name such as United States, UK for the United Kingdom, or a passport
+            MRZ code such as D or GBR
           example: US
         - name: destination
           in: query
@@ -44,7 +45,7 @@ paths:
           required: true
           description: >-
             The destination country or territory: a two-letter ISO code such as
-            JP, or an English name such as Japan
+            JP, an English name such as Japan, or UK for the United Kingdom
           example: JP
       responses:
         '200':
