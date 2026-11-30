@@ -11,13 +11,13 @@ namespace APIVerve.API.VisaRequirements
     public class VisaRequirementsQueryOptions
     {
         /// <summary>
-        /// The passport's country: a two-letter ISO code such as US, or an English name such as United States
+        /// The passport's country: a two-letter ISO code such as US, an English name such as United States, UK for the United Kingdom, or a passport MRZ code such as D or GBR
         /// </summary>
         [JsonProperty("passport")]
         public string Passport { get; set; }
 
         /// <summary>
-        /// The destination country or territory: a two-letter ISO code such as JP, or an English name such as Japan
+        /// The destination country or territory: a two-letter ISO code such as JP, an English name such as Japan, or UK for the United Kingdom
         /// </summary>
         [JsonProperty("destination")]
         public string Destination { get; set; }
